@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@import "@fontsource/vazirmatn";
+body {
+  font-family: "Vazirmatn", sans-serif;
+}
