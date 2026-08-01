@@ -3,3 +3,12 @@
 body {
   font-family: "Vazirmatn", sans-serif;
 }
+
+@keyframes grow-up {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--bar-height);
+  }
+}
