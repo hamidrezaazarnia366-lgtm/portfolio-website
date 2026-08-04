@@ -2,7 +2,7 @@ console.log("script loaded");
 const dashboard = document.getElementById("dashboard");
 const projects = document.getElementById("projects");
 const content = document.getElementById("content");
-
+const Customer = document.getElementById("Customer");
 async function loadPage(page) {
   console.log("loadPage:", page);
 
@@ -19,9 +19,11 @@ async function loadPage(page) {
   }
 }
 
-loadPage("dashboard");
+loadPage("Customer");
 
 projects.addEventListener("click", function () {
   loadPage("projects");
-  projects.classList = active;
+});
+Customer.addEventListener("click", function () {
+  loadPage("Customer");
 });
