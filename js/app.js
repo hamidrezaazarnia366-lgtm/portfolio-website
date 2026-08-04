@@ -1,5 +1,6 @@
 console.log("script loaded");
-
+const dashboard = document.getElementById("dashboard");
+const projects = document.getElementById("projects");
 const content = document.getElementById("content");
 
 async function loadPage(page) {
@@ -18,4 +19,9 @@ async function loadPage(page) {
   }
 }
 
-loadPage("projects");
+loadPage("dashboard");
+
+projects.addEventListener("click", function () {
+  loadPage("projects");
+  projects.classList = active;
+});
