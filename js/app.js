@@ -19,7 +19,7 @@ async function loadPage(page) {
   }
 }
 
-loadPage("Customer");
+loadPage("comments");
 
 projects.addEventListener("click", function () {
   loadPage("projects");
