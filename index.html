@@ -75,7 +75,7 @@
         </span>
       </div>
     </header>
-    <main class="flex justify-center w-full p-4">
+    <main class="flex justify-center w-full p-4 flex-col items-center">
       <section
         class="w-full max-w-[90rem] p-4 flex justify-between items-center flex-col"
       >
@@ -126,7 +126,7 @@
             </div>
             <div class="center__part flex w-full">
               <div
-                class="sidbar h-full p-4 flex flex-col items-start gap-2 w-full max-w-[15rem] border-l-[0.1rem] border-solid border-[#E2E8F0]"
+                class="sidbar min-h-full p-4 flex flex-col items-start gap-2 w-full max-w-[15rem] border-l-[0.1rem] border-solid border-[#E2E8F0]"
               >
                 <button
                   class="w-full rounded-[1rem] px-5 py-3 transition-all border-[0.1rem] border-solid border-blue-600 text-blue-600 font-extrabold text-start"
@@ -167,6 +167,131 @@
                 id="content"
               ></div>
             </div>
+          </div>
+        </div>
+      </section>
+      <section class="w-full max-w-[80rem] mx-auto mt-32 px-6">
+        <div class="text-center mb-14">
+          <span class="text-ms font-bold text-blue-600">خدمات ما</span>
+          <h2 class="text-4xl font-extraboldv mt-3 text-slate-900">
+            هر چیزی که برای سایتتان نیاز دارید
+          </h2>
+          <p class="mt-4 max-w-xl mx-auto text-slate-500">
+            از طراحی رابط کاربری تا توسعه و بهینه سازی، همه چیز را در یک مسیر
+            ساده و حرفه ای انجام میدهیم
+          </p>
+        </div>
+        <!-- cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+          >
+            <!-- icon -->
+            <div
+              class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-200 group-hover:bg-blue-600 group-hover:text-white"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17.25 6.75 22.5 12l-5.25 5.25M6.75 17.25 1.5 12l5.25-5.25M14.25 4.5l-4.5 15"
+                />
+              </svg>
+            </div>
+            <h3 class="mt-6 text-xl font-extrabold text-slate-900">
+              طراحی و توسعه سایت
+            </h3>
+
+            <p class="mt-3 leading-7 text-slate-500">
+              طراحی سایت‌های مدرن، سریع و واکنش‌گرا متناسب با نیاز کسب‌وکار شما.
+            </p>
+
+            <button
+              class="mt-6 font-bold text-blue-600 transition-all duration-300 group-hover:translate-x-1"
+            >
+              بیشتر بدانید →
+            </button>
+          </div>
+          <div
+            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+          >
+            <div
+              class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.847a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.847.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.456-2.456L14.25 6l1.035-.259a3.375 3.375 0 0 0 2.456-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z"
+                />
+              </svg>
+            </div>
+
+            <h3 class="mt-6 text-xl font-extrabold text-slate-900">
+              رابط کاربری
+            </h3>
+
+            <p class="mt-3 leading-7 text-slate-500">
+              ساخت رابط‌های کاربری زیبا و کاربردی با تمرکز روی تجربه کاربر.
+            </p>
+
+            <button
+              class="mt-6 font-bold text-blue-600 transition-all duration-300 group-hover:translate-x-1"
+            >
+              بیشتر بدانید →
+            </button>
+          </div>
+
+          <!-- Card -->
+          <div
+            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+          >
+            <div
+              class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="size-6"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m3.75 13.5 3-3 2.25 2.25 3.75-4.5 3 3 4.5-5.25"
+                />
+              </svg>
+            </div>
+
+            <h3 class="mt-6 text-xl font-extrabold text-slate-900">
+              بهینه‌سازی سایت
+            </h3>
+
+            <p class="mt-3 leading-7 text-slate-500">
+              بهبود سرعت، عملکرد و تجربه کاربری برای داشتن سایتی سریع‌تر.
+            </p>
+
+            <button
+              class="mt-6 font-bold text-blue-600 transition-all duration-300 group-hover:translate-x-1"
+            >
+              بیشتر بدانید →
+            </button>
           </div>
         </div>
       </section>
