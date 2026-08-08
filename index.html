@@ -137,13 +137,6 @@
                 </button>
                 <button
                   class="w-full rounded-[1rem] px-5 py-3 transition-all text-start"
-                  onclick="loadPage('projects')"
-                  id="projects"
-                >
-                  پروژه ها
-                </button>
-                <button
-                  class="w-full rounded-[1rem] px-5 py-3 transition-all text-start"
                   onclick="loadPage('Customer')"
                   id="Customer"
                 >
@@ -151,20 +144,28 @@
                 </button>
                 <button
                   class="w-full rounded-[1rem] px-5 py-3 transition-all text-start"
-                  onclick="loadPage('dashboard')"
+                  id="projects"
+                >
+                  پروژه ها
+                </button>
+
+                <button
+                  class="w-full rounded-[1rem] px-5 py-3 transition-all text-start"
                   id="comments"
                 >
                   نظرات
                 </button>
                 <button
                   class="w-full rounded-[1rem] px-5 py-3 transition-all text-start"
-                  onclick="loadPage('dashboard')"
                   id="settings"
                 >
                   تنظیمات
                 </button>
               </div>
-              <div class="flex w-full" id="content"></div>
+              <div
+                class="flex w-full opacity-100 translate-y-0 transition-all duration-300"
+                id="content"
+              ></div>
             </div>
           </div>
         </div>

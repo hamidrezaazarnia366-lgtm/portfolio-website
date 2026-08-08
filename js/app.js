@@ -1,29 +1,29 @@
 console.log("script loaded");
 const dashboard = document.getElementById("dashboard");
-const projects = document.getElementById("projects");
 const content = document.getElementById("content");
 const Customer = document.getElementById("Customer");
 async function loadPage(page) {
   console.log("loadPage:", page);
 
   try {
+    content.classList.remove("opacity-100", "translate-y-0");
+    content.classList.add("opacity-0", "translate-y-4");
+    await new Promise((resolve) => setTimeout(resolve, 300));
+
     const response = await fetch(`/doshboard/${page}.html`);
+    if (!response.ok) {
+      throw new Error(`Page not found: ${response.status}`);
+    }
 
     console.log("status:", response.status);
-
     const html = await response.text();
-    console.log(html);
     content.innerHTML = html;
+
+    content.classList.remove("opacity-0", "translate-y-4");
+    content.classList.add("opacity-100", "translate-y-0");
   } catch (err) {
     console.error(err);
   }
 }
 
-loadPage("comments");
-
-projects.addEventListener("click", function () {
-  loadPage("projects");
-});
-Customer.addEventListener("click", function () {
-  loadPage("Customer");
-});
+loadPage("dashboard");
