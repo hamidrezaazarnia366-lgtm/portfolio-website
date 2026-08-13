@@ -27,3 +27,19 @@ async function loadPage(page) {
 }
 
 loadPage("dashboard");
+
+//  scrool animation
+
+const elements = document.querySelectorAll(".scroll-animation");
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+elements.forEach((element) => {
+  observer.observe(element);
+});

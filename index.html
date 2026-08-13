@@ -84,22 +84,26 @@
         >
           <div class="top__part w-full max-w-[90rem] flex justify-between">
             <div class="w-[50%] flex justify-center px-6 py-20 flex-col">
-              <h1 class="text-5xl font-extrabold leading-tight text-slate-800">
+              <h1
+                class="scroll-animation slide__right text-5xl font-extrabold leading-tight text-slate-800 transition-all duration-300 delay-[30ms]"
+              >
                 توسعه نرم‌افزار و طراحی وب، فراتر از یک وب‌سایت
               </h1>
-              <h3 class="mt-6 text-lg leading-8 text-slate-600">
+              <h3
+                class="scroll-animation slide__up mt-6 text-lg leading-8 text-slate-600 transition-all duration-300 delay-1000"
+              >
                 از طراحی رابط کاربری و تجربه کاربری گرفته تا توسعه فرانت‌اند و
                 بک‌اند، ما راهکارهایی ارائه می‌دهیم که علاوه بر زیبایی، عملکردی
                 سریع، امنیت بالا و تجربه‌ای لذت‌بخش برای کاربران فراهم می‌کنند.
               </h3>
               <div class="mt-8 flex gap-4">
                 <button
-                  class="rounded-xl bg-blue-600 px-6 py-3 text-white font-medium transition hover:bg-blue-700"
+                  class="scroll-animation slide__right rounded-xl bg-blue-600 px-6 py-3 text-white font-medium transition hover:bg-blue-700 transition-all duration-1000"
                 >
                   شروع همکاری
                 </button>
                 <button
-                  class="rounded-xl border border-blue-600 px-6 py-3 text-blue-600 font-medium transition hover:bg-blue-600 hover:text-white"
+                  class="scroll-animation slide__left rounded-xl border border-blue-600 px-6 py-3 text-blue-600 font-medium transition hover:bg-blue-600 hover:text-white transition-all duration-1000"
                 >
                   درخواست مشاوره رایگان
                 </button>
@@ -110,12 +114,12 @@
               <img
                 src="./public/picturs/InShot_20260807_222444368.png"
                 alt="this is pictur web site"
-                class="max-w-[30rem]"
+                class="max-w-[30rem] scroll-animation zoom-in"
               />
             </div>
           </div>
           <div
-            class="dashboard flex w-full mt-[5rem] max-w-[60rem] flex-col overflow-hidden rounded-[0.5rem] border-[0.1rem] border-solid border-[#E2E8F0] shadow-xl bg-[#F8FAFC]"
+            class="dashboard flex w-full h-full max-h-[54rem] mt-[5rem] max-w-[60rem] flex-col overflow-hidden rounded-[0.5rem] border-[0.1rem] border-solid border-[#E2E8F0] shadow-xl bg-[#F8FAFC]"
           >
             <div
               class="border-b-[0.1rem] border-[#E2E8F0] bg-[#E1F5FE] border-solid w-full p-4"
@@ -172,21 +176,26 @@
       </section>
       <section class="w-full max-w-[80rem] mx-auto mt-32 px-6">
         <div class="text-center mb-14">
-          <span class="text-ms font-bold text-blue-600">خدمات ما</span>
-          <h2 class="text-4xl font-extraboldv mt-3 text-slate-900">
+          <span
+            class="scroll-animation slide__right transition-all duration-500 text-ms font-bold text-blue-600"
+            >خدمات ما</span
+          >
+          <h2
+            class="scroll-animation slide__left transition-all duration-500 text-4xl font-extraboldv mt-3 text-slate-900"
+          >
             هر چیزی که برای سایتتان نیاز دارید
           </h2>
-          <p class="mt-4 max-w-xl mx-auto text-slate-500">
+          <p
+            class="scroll-animation zoom-in transition-all duration-500 mt-4 max-w-xl mx-auto text-slate-500"
+          >
             از طراحی رابط کاربری تا توسعه و بهینه سازی، همه چیز را در یک مسیر
             ساده و حرفه ای انجام میدهیم
           </p>
         </div>
-        <!-- cards -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div
-            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+            class="scroll-animation slide__up group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-700 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
           >
-            <!-- icon -->
             <div
               class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-200 group-hover:bg-blue-600 group-hover:text-white"
             >
@@ -220,7 +229,7 @@
             </button>
           </div>
           <div
-            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+            class="scroll-animation slide__up group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-700 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
           >
             <div
               class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white"
@@ -256,9 +265,8 @@
             </button>
           </div>
 
-          <!-- Card -->
           <div
-            class="group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
+            class="scroll-animation slide__up group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-700 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)] delay"
           >
             <div
               class="flex items-center justify-center w-12 h-12 rounded-xl bg-blue-50 text-blue-600 transition-all duration-300 group-hover:bg-blue-600 group-hover:text-white"
