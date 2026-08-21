@@ -1,7 +1,7 @@
 console.log("script loaded");
 const dashboard = document.getElementById("dashboard");
-const content = document.getElementById("content");
 const Customer = document.getElementById("Customer");
+const active = ["font-extrabold", "text-blue-600"];
 async function loadPage(page) {
   console.log("loadPage:", page);
 
@@ -25,6 +25,14 @@ async function loadPage(page) {
     console.error(err);
   }
 }
+Customer.addEventListener("click", function () {
+  dashboard.classList.remove(...active);
+  Customer.classList.add(...active);
+});
+dashboard.addEventListener("click", function () {
+  Customer.classList.remove(...active);
+  dashboard.classList.add(...active);
+});
 
 loadPage("dashboard");
 
@@ -32,14 +40,13 @@ loadPage("dashboard");
 
 const elements = document.querySelectorAll(".scroll-animation");
 
-const observer = new IntersectionObserver((entries) => {
+const view = new IntersectionObserver(function (entries) {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
       entry.target.classList.add("show");
     }
   });
 });
-
 elements.forEach((element) => {
-  observer.observe(element);
+  view.observe(element);
 });
