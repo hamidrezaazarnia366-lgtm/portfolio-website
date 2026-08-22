@@ -9,16 +9,36 @@
   </head>
   <body>
     <header class="w-full p-4 flex justify-center">
-      <div class="w-full max-w-[100rem] p-4 flex justify-between items-center">
+      <div
+        class="w-full max-w-[100rem] px-6 py-4 flex justify-between items-center rounded-2xl shadow-xl border border-blue-400"
+      >
+        <span class="block lg:hidden">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-8 block lg:hidden p-1 rounded-xl transition-all duration-300 hover:bg-[#dddddd6c]"
+            id="open-sidebar"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+            />
+          </svg>
+        </span>
         <button
-          class="px-[2rem] border-[0.1rem] border-blue-600 border-solid rounded-[1rem] text-blue-600 h-[3rem] text-center transition hover:bg-blue-600 hover:text-[#fff]"
+          class="hidden lg:block px-[1.5rem] text-[0.9rem] tablet:text-[1rem] tablet:px-[2rem] border-[0.1rem] border-blue-600 border-solid rounded-[1rem] text-blue-600 h-[3rem] text-center transition hover:bg-blue-600 hover:text-[#fff]"
         >
           ثبت سفارش
         </button>
-        <nav class="flex justify-center gap-4 p-4">
+
+        <nav class="hidden lg:flex justify-center gap-4">
           <a
             href="#"
-            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1.1rem]"
+            class="group rounded-xl px-4 py-[0.5rem] text-[#000] relative font-medium text-[1rem]"
             >صفحه اصلی
             <span
               class="absolute bg-[#000] left-0 -bottom-1 w-0 h-[0.1rem] transition-all ease-in duration-[0.2s] group-hover:w-full"
@@ -26,7 +46,7 @@
           </a>
           <a
             href="#"
-            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1.1rem]"
+            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1rem]"
             >وبلاگ
             <span
               class="absolute bg-[#000] left-0 -bottom-1 w-0 h-[0.1rem] transition-all ease-in duration-[0.2s] group-hover:w-full"
@@ -34,7 +54,7 @@
           </a>
           <a
             href="#"
-            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1.1rem]"
+            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1rem]"
             >درباره ما
             <span
               class="absolute bg-[#000] left-0 -bottom-1 w-0 h-[0.1rem] transition-all ease-in duration-[0.2s] group-hover:w-full"
@@ -42,7 +62,7 @@
           </a>
           <a
             href="#"
-            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1.1rem]"
+            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1rem]"
             >نمونه کارها
             <span
               class="absolute bg-[#000] left-0 -bottom-1 w-0 h-[0.1rem] transition-all ease-in duration-[0.2s] group-hover:w-full"
@@ -50,11 +70,57 @@
           </a>
           <a
             href="#"
-            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1.1rem]"
+            class="group px-4 py-[0.5rem] text-[#000] relative font-medium text-[1rem]"
             >ورود / ثبت نام
             <span
               class="absolute bg-[#000] left-0 -bottom-1 w-0 h-[0.1rem] transition-all ease-in duration-[0.2s] group-hover:w-full"
             ></span>
+          </a>
+        </nav>
+        <!-- mobile mode links -->
+        <nav
+          class="mobile__links flex lg:hidden justify-start w-full max-w-[19rem] transition-all duration-700 gap-4 fixed top-0 bottom-0 right-[-19rem] h-full p-4 bg-[#11111157] backdrop-blur-xl z-[1000] flex-col"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-8 text-red-400"
+            id="close-sidebar"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="m9.75 9.75 4.5 4.5m0-4.5-4.5 4.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
+            />
+          </svg>
+
+          <a
+            href="#"
+            class="group rounded-xl w-full px-4 py-[0.5rem] text-blue-600 relative font-medium text-[1rem] transition-all duration-700 hover:-translate-y-1 duration-100 hover:bg-blue-400 hover:text-white"
+            >صفحه اصلی
+          </a>
+          <a
+            href="#"
+            class="group rounded-xl w-full px-4 py-[0.5rem] text-blue-600 relative font-medium text-[1rem] transition-all duration-700 hover:-translate-y-1 duration-100 hover:bg-blue-400 hover:text-white"
+            >وبلاگ
+          </a>
+          <a
+            href="#"
+            class="group rounded-xl w-full px-4 py-[0.5rem] text-blue-600 relative font-medium text-[1rem] transition-all duration-700 hover:-translate-y-1 duration-100 hover:bg-blue-400 hover:text-white"
+            >درباره ما
+          </a>
+          <a
+            href="#"
+            class="group rounded-xl w-full px-4 py-[0.5rem] text-blue-600 relative font-medium text-[1rem] transition-all duration-700 hover:-translate-y-1 duration-100 hover:bg-blue-400 hover:text-white
+            >نمونه کارها
+          </a>
+          <a
+            href="#"
+            class="group rounded-xl w-full px-4 py-[0.5rem] text-blue-600 relative font-medium text-[1rem] transition-all duration-700 hover:-translate-y-1 duration-100 hover:bg-blue-400 hover:text-white"
+            >ورود / ثبت نام
           </a>
         </nav>
         <span class="max-w-[3rem] flex">

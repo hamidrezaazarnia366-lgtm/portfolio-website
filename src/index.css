@@ -1,5 +1,8 @@
 @import "tailwindcss";
 @import "@fontsource/vazirmatn";
+@theme {
+  --breakpoint-tablet: 900px;
+}
 body {
   font-family: "Vazirmatn", sans-serif;
 }

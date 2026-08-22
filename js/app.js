@@ -50,3 +50,24 @@ const view = new IntersectionObserver(function (entries) {
 elements.forEach((element) => {
   view.observe(element);
 });
+
+// open and close sidebar
+
+const openSideber = document.getElementById("open-sidebar");
+const closeSideber = document.getElementById("close-sidebar");
+const mobileNaveBar = document.querySelector(".mobile__links");
+
+if (openSideber && mobileNaveBar) {
+  openSideber.addEventListener("click", function () {
+    if (mobileNaveBar.classList.contains("right-[-19rem]")) {
+      mobileNaveBar.classList.remove("right-[-19rem]");
+      mobileNaveBar.classList.add("right-0");
+    }
+  });
+  closeSideber.addEventListener("click", function () {
+    if (mobileNaveBar.classList.contains("right-0")) {
+      mobileNaveBar.classList.remove("right-0");
+      mobileNaveBar.classList.add("right-[-19rem]");
+    }
+  });
+}
