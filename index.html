@@ -8,9 +8,9 @@
     <link rel="stylesheet" href="./src/index.css" />
   </head>
   <body>
-    <header class="w-full p-4 flex justify-center">
+    <header class="w-full sm:p-4 flex justify-center">
       <div
-        class="w-full max-w-[100rem] px-6 py-4 flex justify-between items-center rounded-2xl shadow-xl border border-blue-400"
+        class="w-full max-w-[100rem] px-6 py-4 flex border-b justify-between items-center sm:rounded-2xl sm:shadow-[0_8px_30px_rgba(15,23,42,0.08)] sm:border border-blue-400"
       >
         <span class="block lg:hidden">
           <svg
@@ -19,7 +19,7 @@
             viewBox="0 0 24 24"
             stroke-width="1.5"
             stroke="currentColor"
-            class="size-8 block lg:hidden p-1 rounded-xl transition-all duration-300 hover:bg-[#dddddd6c]"
+            class="size-8 p-1 rounded-xl transition-all duration-300 hover:bg-[#dddddd6c]"
             id="open-sidebar"
           >
             <path
@@ -30,7 +30,7 @@
           </svg>
         </span>
         <button
-          class="hidden lg:block px-[1.5rem] text-[0.9rem] tablet:text-[1rem] tablet:px-[2rem] border-[0.1rem] border-blue-600 border-solid rounded-[1rem] text-blue-600 h-[3rem] text-center transition hover:bg-blue-600 hover:text-[#fff]"
+          class="hidden lg:block px-[1.5rem] text-[0.9rem] tablet:text-[1rem] border-[0.1rem] border-blue-600 border-solid rounded-[1rem] text-blue-600 h-[3rem] text-center transition hover:bg-blue-600 hover:text-[#fff]"
         >
           ثبت سفارش
         </button>
@@ -79,7 +79,8 @@
         </nav>
         <!-- mobile mode links -->
         <nav
-          class="mobile__links flex lg:hidden justify-start w-full max-w-[19rem] transition-all duration-700 gap-4 fixed top-0 bottom-0 right-[-19rem] h-full p-4 bg-[#11111157] backdrop-blur-xl z-[1000] flex-col"
+          id="mobile__links"
+          class="fixed top-0 right-0 z-[1000] flex h-dvh w-[19rem] max-w-[85vw] translate-x-full flex-col gap-4 bg-[#11111157] p-4 backdrop-blur-xl transition-transform duration-700 lg:hidden"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -87,7 +88,7 @@
             viewBox="0 0 24 24"
             stroke-width="1.5"
             stroke="currentColor"
-            class="size-8 text-red-400"
+            class="size-8 text-red-400 block lg:hidden"
             id="close-sidebar"
           >
             <path
@@ -129,27 +130,32 @@
       </div>
     </header>
     <main class="flex justify-center w-full p-4 flex-col items-center">
+      <!-- hero and dashboard section -->
       <section
-        class="w-full max-w-[90rem] p-4 flex justify-between items-center flex-col"
+        class="w-full mx-auto max-w-[90rem] p-4 flex sm justify-between items-center flex-col"
       >
         <div
           class="w-full max-w-[90rem] flex flex-col justify-center items-center"
         >
-          <div class="top__part w-full max-w-[90rem] flex justify-between">
-            <div class="w-[50%] flex justify-center px-6 py-20 flex-col">
+          <div
+            class="top__part w-full max-w-[90rem] flex flex-col sm:flex-row justify-between"
+          >
+            <div
+              class="w-[100%] sm:w-[50%] flex justify-center px-6 py-20 flex-col"
+            >
               <h1
-                class="scroll-animation slide__right text-5xl font-extrabold leading-tight text-slate-800 transition-all duration-300 delay-[30ms]"
+                class="scroll-animation slide__right text-3xl lg:text-5xl font-extrabold leading-tight text-slate-800 transition-all duration-300 delay-[30ms]"
               >
                 توسعه نرم‌افزار و طراحی وب، فراتر از یک وب‌سایت
               </h1>
               <h3
-                class="scroll-animation slide__up mt-6 text-lg leading-8 text-slate-600 transition-all duration-300 delay-1000"
+                class="scroll-animation slide__up mt-6 text-[1rem] lg:text-xl leading-8 text-slate-600 transition-all duration-300 delay-1000"
               >
                 از طراحی رابط کاربری و تجربه کاربری گرفته تا توسعه فرانت‌اند و
                 بک‌اند، ما راهکارهایی ارائه می‌دهیم که علاوه بر زیبایی، عملکردی
                 سریع، امنیت بالا و تجربه‌ای لذت‌بخش برای کاربران فراهم می‌کنند.
               </h3>
-              <div class="mt-8 flex gap-4">
+              <div class="mt-8 flex gap-4 flex-col sm:flex-row">
                 <button
                   class="scroll-animation slide__right rounded-xl bg-blue-600 px-6 py-3 text-white font-medium transition hover:bg-blue-700 transition-all duration-1000"
                 >
@@ -163,16 +169,18 @@
               </div>
             </div>
 
-            <div class="w-[50%] flex justify-center items-center">
+            <div
+              class="w-[100%] sm:w-[50%] mx-auto flex justify-center items-center"
+            >
               <img
                 src="./public/picturs/InShot_20260807_222444368.png"
                 alt="this is pictur web site"
-                class="max-w-[30rem] scroll-animation zoom-in"
+                class="block h-auto w-full max-w-[20rem] md:max-w-[30rem] scroll-animation zoom-in"
               />
             </div>
           </div>
           <div
-            class="dashboard flex w-full h-full mt-[5rem] max-w-[60rem] flex-col overflow-hidden rounded-[0.5rem] border-[0.1rem] border-solid border-[#E2E8F0] shadow-xl bg-[#F8FAFC]"
+            class="dashboard hidden xl:flex w-full h-full mt-[5rem] max-w-[60rem] flex-col overflow-hidden rounded-[0.5rem] border-[0.1rem] border-solid border-[#E2E8F0] shadow-xl bg-[#F8FAFC]"
           >
             <div
               class="border-b-[0.1rem] border-[#E2E8F0] bg-[#E1F5FE] border-solid w-full p-4"
@@ -227,14 +235,14 @@
           </div>
         </div>
       </section>
-      <section class="w-full max-w-[80rem] mx-auto mt-32 px-6">
+      <section class="max-w-[80rem] mx-auto mt-32 sm:px-6">
         <div class="text-center mb-14">
           <span
             class="scroll-animation slide__right transition-all duration-500 text-ms font-bold text-blue-600"
             >خدمات ما</span
           >
           <h2
-            class="scroll-animation transition-all duration-500 delay-1000 slide__left text-4xl font-extraboldv mt-3 text-slate-900"
+            class="scroll-animation transition-all duration-500 delay-1000 slide__left text-3xl font-extrabold sm:text-4xl mt-3 text-slate-900"
           >
             هر چیزی که برای سایتتان نیاز دارید
           </h2>
@@ -245,7 +253,9 @@
             ساده و حرفه ای انجام میدهیم
           </p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 justify-center"
+        >
           <div
             class="scroll-animation slide__up group p-7 rounded-2xl border border-slate-200 bg-white transition-all duration-700 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(37,99,235,0.10)]"
           >
@@ -374,7 +384,7 @@
             حرفه‌ای برای کاربران ایجاد کنیم
           </p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-12">
           <div
             class="scroll-animation transition-all duration-500 delay-300 slide__right group p-7 bg-white border border-[#E2E8F0] rounded-2xl transition-all duration-500 hover:-translate-y-2 hover:border-blue-200 hover:shadow-[0_1rem_2rem_rgba(15,23,42,0.08)]"
           >
@@ -507,7 +517,9 @@
           <span
             class="hidden md:block absolute top-7 left-[12%] right-[12%] bg-[#E2E8F0] h-[0.15rem] rounded-2xl"
           ></span>
-          <div class="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-6">
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-6"
+          >
             <div
               class="scroll-animation transition-all duration-500 delay-700 slide__up group flex flex-col items-center text-center"
             >
@@ -582,7 +594,7 @@
           <span class="text-[#0288D1] text-sm font-extrabold"
             >آماده شروع هستید ؟</span
           >
-          <h2 class="text-[#475569] text-3xl md:text-4xl font-extrabold">
+          <h2 class="text-[#475569] text-2xl md:text-4xl font-extrabold">
             ایده‌تان را به یک وب‌سایت حرفه‌ای تبدیل کنید
           </h2>
           <p
