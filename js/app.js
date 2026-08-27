@@ -60,10 +60,13 @@ const mobileNaveBar = document.getElementById("mobile__links");
 if (openSideber && closeSideber && mobileNaveBar) {
   const openMenue = () => {
     mobileNaveBar.classList.remove("translate-x-full");
+    closeSideber.classList.remove("hidden");
     // mobileNaveBar.classList.add("right-0");
   };
   const closeMenue = () => {
     mobileNaveBar.classList.add("translate-x-full");
+    closeSideber.classList.add("hidden");
+
     // mobileNaveBar.classList.remove("right-0");
   };
   openSideber.addEventListener("click", openMenue);
